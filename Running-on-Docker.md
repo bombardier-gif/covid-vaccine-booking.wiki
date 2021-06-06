@@ -24,3 +24,16 @@ docker run --rm \
 ℹ️ Windows Users, Please change `$(pwd)/configs` to your directory or use powershell.
 - (Optional Pro-Tip) After your first run, replace `-it` with `-d` to run as daemon.
 - For Docker on AWS, add `--network="host"` in docker run command. AWS Metadata service won't work without this.
+
+## Updating to latest release
+- Use the following command:
+```bash
+docker pull docker.pkg.github.com/bombardier-gif/covid-vaccine-booking/cowin:latest
+```
+
+## Building Locally
+ℹ️ You need write access Personal Access Token. You might need to [update your token access](https://github.com/settings/tokens)  
+```bash
+docker build -t docker.pkg.github.com/bombardier-gif/covid-vaccine-booking/cowin:latest -f Dockerfile .
+```
+
