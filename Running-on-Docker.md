@@ -6,9 +6,9 @@ Install docker on your system from [here](https://docs.docker.com/get-docker/).
 
 ## Login
 1. Create your personal access token from [here](https://github.com/settings/tokens/new?scopes=read:packages).
-2. Change `<YOUR_TOKEN_FROM_STEP_3>` and `<GITHUB_USERNAME>` from the following script and run it.
+2. Change `<YOUR_TOKEN>` and `<GITHUB_USERNAME>` from the following script and run it.
    ```bash
-   export PAT=<YOUR_TOKEN_FROM_STEP_3>
+   export PAT=<YOUR_TOKEN>
    echo $PAT | docker login docker.pkg.github.com -u <GITHUB_USERNAME> --password-stdin
    ```
 
