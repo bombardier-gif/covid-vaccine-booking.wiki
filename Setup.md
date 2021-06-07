@@ -1,4 +1,4 @@
-#Setup Instructions for Windows / Linux & MacOS / Docker
+# Setup Instructions for Windows / Linux & MacOS / Docker
 
 ## Windows
 For Windows user, three methods are provided. Use any one of them.
