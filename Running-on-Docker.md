@@ -26,6 +26,7 @@ docker run --rm \
 Note:
 - (Optional Pro-Tip) After your first run, replace `-it` with `-d` to run as daemon.
 - For Docker on AWS, add `--network="host"` in docker run command. AWS Metadata service won't work without this.
+- Specifying `--config /configs/<file_name.json>` is needed for your configurations to be stored. Without specifying that it won't be saved.
 - Your config files get stored in `configs` folder of current directory where you are executing the command.
 
 ## Updating to latest release
